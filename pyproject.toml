@@ -16,7 +16,7 @@ test = [
   "pytest-aiohttp==1.1.1",
   "pytest-homeassistant-custom-component==0.13.375",
   "pytest-cov==7.1.0",
-  "ruff==0.17.7",
+  "ruff==0.17.8",
   # habluetooth 10 removed util.recover_adapter, which the bluetooth fixture in
   # pytest-homeassistant-custom-component patches. Drop once that is fixed.
   "habluetooth<10",
