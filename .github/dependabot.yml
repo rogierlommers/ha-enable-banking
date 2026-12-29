@@ -22,3 +22,7 @@ updates:
       python-dependencies:
         patterns:
           - "*"
+    ignore:
+      # Held below 10 in pyproject.toml until pytest-homeassistant-custom-component
+      # supports habluetooth 10. Remove together with that pin.
+      - dependency-name: "habluetooth"
